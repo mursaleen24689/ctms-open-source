@@ -45,6 +45,10 @@ and reliability fixes, and the upgrade notes for existing installations.
 
 See `CONTRIBUTING.md` for the proposed development and disclosure process. Report security issues privately to the repository maintainers instead of posting exploit details publicly.
 
+## Contact
+
+For licensing questions, collaboration, or other project inquiries, email Mursaleen at [mursaleen@neduet.edu.pk](mailto:mursaleen@neduet.edu.pk). Please include the project name in the subject.
+
 ## License
 
 This project is released under the MIT License. See `LICENSE`.
