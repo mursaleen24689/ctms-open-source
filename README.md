@@ -1,6 +1,6 @@
 # CTMS — Laboratory Management System
 
-An open-source web application starter for managing laboratory samples, test data, report review, report delivery, user access, notifications, and operational records.
+CTMS is an open-source laboratory management system starter for tracking samples, recording test results and reviewing reports before delivery. It includes a React interface, a PHP API, user access controls and notifications.
 
 This repository is a software template. It does not include a production database, user accounts, customer reports, passwords, API keys, or organization-specific branding. Configure those for your own installation before use.
 
